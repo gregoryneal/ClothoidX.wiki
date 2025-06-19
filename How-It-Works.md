@@ -1,0 +1,3 @@
+## Structure
+
+The project is loosely structured into two main branches, the backend handles all of the math, as well as methods to generate tangents and curvatures given a list of points. The other part of the project are the solutions, each solution is a static class named after the researcher or researchers who described it. For example ClothoidX.ClothoidSolutionWaltonMeek has methods of interpolation described by Walton & Meek. Each solution set will have at least a G1 or G2 method to connect two points with G1 or G2 continuity, and they will also have a corresponding Spline method, to build a single curve that passes through every given point. 
