@@ -21,7 +21,7 @@ where:
 
 Integrating the curvature with respect to arc length gives us the tangent angle as a function of arc length.
 
-$\theta(s) = \int_0^s k_{o} + k'LdL = k_{o}s + \frac{k's}{2}$
+$\theta(s) = \int_0^s k_{o} + k'LdL = k_{o}s + \frac{k's^2}{2}$
 
 $\theta(s)$ is the angle of the tangent line at each point along the curve. So to find the actual values we can integrate the sine and cosine of the tangent angle. 
 
