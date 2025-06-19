@@ -1,9 +1,9 @@
 ## Objects
-- ClothoidSegment
-- ClothoidCurve
+- [ClothoidSegment](./ClothoidSegment)
+- [ClothoidCurve](./ClothoidCurve)
 
 ## Solutions
-- ClothoidSolutionBertolazzi
-- ClothoidSolutionSinghMcCrae
-- ClothoidSolutionWaltonMeek
+- [ClothoidSolutionBertolazziFrego](./ClothoidSolutionBertolazziFrego)
+- [ClothoidSolutionSinghMcCrae](./ClothoidSolutionSinghMcCrae)
+- [ClothoidSolutionWaltonMeek](./ClothoidSolutionWaltonMeek)
 
