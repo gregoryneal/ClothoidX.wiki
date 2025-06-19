@@ -25,3 +25,5 @@ Note: If the segment is close enough to a line segment or circular segment, it i
   - Sample this segment by a given arc length (must be between ArcLengthStart and ArcLengthEnd inclusive).
 - `SampleSegmentByRelativeLength(double value)`
   - Sample this segment by a relative value between 0 and 1 inclusive.
+- `Tangent(double arcLength)`
+  - Sample the tangent angle at some arc length along the segment.
