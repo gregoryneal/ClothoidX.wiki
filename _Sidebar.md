@@ -1,2 +1,2 @@
-[Home](./Home)
-[API Reference](./API-Reference)
+* [Home](./Home)
+* [API Reference](./API-Reference)
