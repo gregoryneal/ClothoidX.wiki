@@ -1,5 +1,3 @@
-![logo](https://github.com/user-attachments/assets/844775d1-815b-4121-9acc-ca849734258e)
-
 # Welcome to ClothoidX
 
 ClothoidX is a modern C# library dedicated to the generation, analysis, and interpolation of clothoid curves, also known as Euler spirals or Cornu spirals. These curves are essential in applications requiring smooth transitions of curvature, such as road design, robotics path planning, rail systems, and geometric modeling.
